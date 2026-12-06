@@ -19,8 +19,7 @@
 /
 &ELECTRONS
     conv_thr = 1.0d-10
-    diagonalization = 'david'
-    diago_david_ndim = 4
+    diagonalization = 'cg'
     diago_full_acc = .true.
 /
 &IONS

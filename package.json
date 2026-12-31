@@ -58,7 +58,8 @@
         "prepare": "husky install || exit 0",
         "prettier": "prettier --check src/js tests/js",
         "test": "TS_NODE_PROJECT=tests/tsconfig.json nyc --reporter=text mocha --recursive --bail tests/js",
-        "transpile": "tsc"
+        "transpile": "tsc",
+        "prepublishOnly": "npm run transpile"
     },
     "engines": {
         "node": ">=20.0.0"
